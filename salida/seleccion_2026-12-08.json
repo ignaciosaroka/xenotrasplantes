@@ -1,0 +1,153 @@
+{
+  "generado": "2026-12-08T00:19",
+  "periodo": {
+    "desde": "2026-12-01",
+    "hasta": "2026-12-08"
+  },
+  "orden_categorias": [
+    "Hitos clínicos",
+    "Ciencia y preprints",
+    "Ensayos clínicos",
+    "Regulatorio",
+    "Industria y financiamiento",
+    "Patentes",
+    "Bioética y opinión pública",
+    "Región (América Latina)",
+    "Otros"
+  ],
+  "seleccion": [
+    {
+      "titulo": "Historic Milestone for Pig Kidney Transplants as First Recipient Reaches One Year Without Dialysis",
+      "fuente": "Discover Magazine",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZW92LTFvclhRVVcxQjNkTHlVT0dHQS1tTG02VFNNQVphZkc1LUM2SEpRWDB5V2dZbEkzeVRSamdOcUt2bHFIcE5ycWlkMkdDTi1mdUZCYWlTblNRemZVdFc3cHA0UEJ0UkgtekhFWTgyNV9ZUkV5M3RwOW55eVFIMHozNUV3WUd5UXBqRTJ6X0lIamNUdk9xODh0TWlZQldoRkZXQTU4UG1hVzNESUZKZDJnVXV4SVZFLTlhWXRYS3NuRjJ0RWJrOXZBa3RLZlU2bTNn?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 4,
+      "categoria": "Hitos clínicos",
+      "resumen_previo": "El primer receptor de un riñón de cerdo modificado genéticamente alcanzó el hito de un año funcionando sin necesidad de diálisis. Este resultado representa un avance significativo en la viabilidad clínica de los xenotrasplantes renales, demostrando supervivencia prolongada del órgano.",
+      "extracto": "Historic Milestone for Pig Kidney Transplants as First Recipient Reaches One Year Without Dialysis Discover Magazine"
+    },
+    {
+      "titulo": "Expanding access to kidney transplantation: novel strategies offer new hope",
+      "fuente": "Nature",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aUDZ0UVJ0amg3MWloSDI0NlNPWVdOYWkxd3lMOTRpcEdWRjNLNTBZbGVBbWZRcmZ1d0tiMXZtaEpNTDdBVWdVSU5WVHkybWh1Q2t5QkdPektyUlJQdm0w?oc=5",
+      "tipo": "prensa",
+      "nivel": 2,
+      "etiqueta_nivel": "reporteo original",
+      "relevancia": 3,
+      "categoria": "Ciencia y preprints",
+      "resumen_previo": "Un artículo en Nature examina estrategias novedosas para expandir el acceso a trasplantes renales, incluyendo enfoques complementarios. El trabajo ofrece una perspectiva de síntesis sobre nuevas alternativas frente a la escasez persistente de órganos.",
+      "extracto": "Expanding access to kidney transplantation: novel strategies offer new hope Nature"
+    },
+    {
+      "titulo": "United Therapeutics price target raised to $710 from $695 at JPMorgan",
+      "fuente": "TipRanks",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEFGWUJhdjNJTWZSTk1zQWNITUV4NEZlWDlzT1lZZGJrZkRvWGZoVUlmdFZlTGdwc283Q3F6OS1rOXE2V19iX0JFR3dPUGR2NzA1ajN3N29pOVdVbGg5T1ZycDlJS1c4S2QtTktjTEdwVVlEdU1MSDNnQjYxN0FnQlJ3NmEzODNMTlZpNjFRZENjQWtVTGZjcWhxdUpTaHZIcjNhNHQycUJESzFvdGViRFdtMzl1RDEy?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 2,
+      "categoria": "Industria y financiamiento",
+      "resumen_previo": "",
+      "extracto": "United Therapeutics price target raised to $710 from $695 at JPMorgan TipRanks"
+    },
+    {
+      "titulo": "Una paciente supera un año sin diálisis tras recibir un riñón de cerdo modificado genéticamente",
+      "fuente": "3tres3.com",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hsS2JvV2Y2N01rb1dyRTE1WXVBYnE3OFFzZlZYRElwU0dYX1paU0V6RHZFN1FrZFgwcEFvNG5XWXpycmZsclY2b3RXQXVXTDA4TjMxQlpkZ3dCMEplZnBaYnlXMnFYNTI5c3J3YjhDMFdUeWNiem9wZWxfQ1lpaldWNVhnaHFjM1Y2MzNsX1diYlVLYXNFT1BHOGRvT1ZrMUQyOA?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 3,
+      "categoria": "Hitos clínicos",
+      "resumen_previo": "Una paciente alcanzó el primer aniversario sin requerir diálisis tras recibir un riñón de cerdo modificado genéticamente. Aunque es reescritura del acontecimiento ya reportado en otras fuentes, confirma la supervivencia funcional del xenotrasplante renal más allá de doce meses.",
+      "extracto": "Una paciente supera un año sin diálisis tras recibir un riñón de cerdo modificado genéticamente 3tres3.com"
+    }
+  ],
+  "menciones": [],
+  "descartados": [
+    {
+      "titulo": "La buena noticia: Nairobi elimina el tracoma como problema de salud pública",
+      "fuente": "Diario Las Américas",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFd1bEpscy14Q3psdEdScEVtSzZjbFJ2OXI0THY5QUNnZVFtelBNQ1NITTNPemo2c2wtSjV3SkpvMm16QVZDYVQ4ZEFZZGxfUnhNM0IyXzhPVGxHMEE4c1lLaVVod2UxQmd4Slp1dXZxRUFxMEE4YjNTb1BmZ2x5MUQzY1BUN0NPekRWQW9QYTl2Z1Fuc3BjdW56SmVyeTZpYWpzMWJVSjgzUGVydzJReWowNFFwaGNWbEZzZW5jYjhVbWPSAcMBQVVfeXFMTmRXdWxKbHMteEN6bHRHUnBFbUs2Y2xSdjlyNEx2OUFDZ2VRbXpQTUNTSE0zT3pqNnNsLUo1d0pKbzJtekFWQ2FUOGRBWWRsX1J4TTNCMl84T1RsRzBBOHNZS2lVaHdlMUJneEpadXV2cUVBcTBBOGIzU29QZmdseTFEM2NQVDdDT3pEVkFvUGE5dmdRbnNwY3Vuekplcnk2aWFqczFiVUo4M1BlcncyUXlqMDRRcGhjVmxGc2VuY2I4VW1j?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "La buena noticia: Nairobi elimina el tracoma como problema de salud pública Diario Las Américas"
+    },
+    {
+      "titulo": "U.S. Stocks Likely To Extend Last Friday's Slump In Early Trading",
+      "fuente": "RTTNews",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjZTNUZoTGF0bXNYY194R2tobGZnaUROdUI0dTJGanRBbUxVYV9WZG9DZ1lON1pSZnY5UVl4QXNVZ1FDQzI1Wm5xZlVFd21hUnZ0TVdkVnBtMzZwbThKUV9ZakVfXzY3TWVCQlppYVZFS2ExRkw0T3BRRFZ3S2NTTE54eVdVTlkwWVBIWmlZRkU2T0lCQXJ0c2djeGR3Ym5SM1g5UVlPRGxGZTd2a3c?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "U.S. Stocks Likely To Extend Last Friday's Slump In Early Trading RTTNews"
+    },
+    {
+      "titulo": "'Paralyzed' Security Council Stalls UN Chief Election",
+      "fuente": "RTTNews",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWGVabW9PNEotdHhVZ01WLXM4dHhjMldWNDVzUF8zOEZyb1pWMWR2ZEZSeXZPNmxkWG1lVFVRRzgzZ0I2dmMyczRUR1kxTUpEejZhZnV0cHZOWTR0c0x5SHIyc3U2WDNFd29CLU54Yzk2bjJmSDI2emUxZXh4Q3V3VGN5VUdRMC14alBMMTlfcnZ0RTNBSHVpVE9wZ3g?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "'Paralyzed' Security Council Stalls UN Chief Election RTTNews"
+    },
+    {
+      "titulo": "Morning Market Movers: TWG, WFF, MOD, POAS, See Big Swings",
+      "fuente": "RTTNews",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQenRuTW8yUS0xN2hjeUM1VndPN3hpNVU5NWgxMUtDcVBNV19XU3BCNThvazhYNjdoMVNDSjFwVUowOHlWTU5uOE1Nb0FUU2tmZzcySXRpR0lyWjZBUnpXQ3l3TEgtem4tbmZ2TTB5MXBXTHlZNGw5dU5QaUZibU9BdUcwdm9MbUF0bWY5ZXM2WjEyQk1uc0JReU00dlZDMEE?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "Morning Market Movers: TWG, WFF, MOD, POAS, See Big Swings RTTNews"
+    },
+    {
+      "titulo": "US Fighter Jet Downed Near Strait Of Hormuz In Friendly Fire: CENTCOM",
+      "fuente": "RTTNews",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGtIRHo5bzJxc1BTeVI3c3l5LWxydndMRWF2U0JHdHV3WHV3Y1ZQZE45SS01OERsbmJ4X29HZkdRcGJpcDVTOVZkdkxvLTE4WHp3Q3UyTjZRMjRXWHNrOVVheEZFNjdrdy04NDFHRW9wcDJNWjVaTUNNcTBLZDhSdlZOOGhPTmhpRFR4VlVnejFlaHdwU216MWFicF9Ra1FoTThqb3c3MFd4QmNUYWlibXNSbw?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "US Fighter Jet Downed Near Strait Of Hormuz In Friendly Fire: CENTCOM RTTNews"
+    },
+    {
+      "titulo": "BIDF 2027: documental descentralizado en Budapest y quince ciudades húngaras",
+      "fuente": "Foro3D",
+      "fecha": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDhoM0JMN2FSWnJiU21zaEpoZ0o3MkJtbld1UVNPQmFpQnYtRU5IUE1jN04ydWs4WDNBaTdzX1ZWVXV1NE9RTlE1dGNQdFVkZWNPYVNZZzk4RVFHZzZEQ1ZIa1FsazIyX3JpMWFPcUEwWEMybjFpc3JMMWl6NmRJeDZTUHllTWJaOEw2akxNbnFHRnBSeVdXMm9YSlRTMGJhT1BBeFlLOElPR0dGM3c?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "BIDF 2027: documental descentralizado en Budapest y quince ciudades húngaras Foro3D"
+    }
+  ]
+}
