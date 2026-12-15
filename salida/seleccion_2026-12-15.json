@@ -1,0 +1,140 @@
+{
+  "generado": "2026-12-15T08:16",
+  "periodo": {
+    "desde": "2026-12-08",
+    "hasta": "2026-12-15"
+  },
+  "orden_categorias": [
+    "Hitos clínicos",
+    "Ciencia y preprints",
+    "Ensayos clínicos",
+    "Regulatorio",
+    "Industria y financiamiento",
+    "Patentes",
+    "Bioética y opinión pública",
+    "Región (América Latina)",
+    "Otros"
+  ],
+  "seleccion": [
+    {
+      "titulo": "Los xenotrasplantes, en la encrucijada",
+      "fuente": "Redacción Médica",
+      "fecha": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObnRVMnFwb2F0UGlnbVRlNkNOTTlPQmxvbG1sUDRDR1BfeWdTdXBzWjB1UkVtQ1BHY2N2M0pvbnphd2lKQW1NSUo5WktNRmxHbmpEMVpLT0VLd0JEYmhlYWVLdFNRT3UwLUNTQVpTQl9UeFdzclpYQVVlalJLZUg3TGwxN0p2cGVOejBsZkZUdFR2TlhNeERZZ24xWjBPYm1MOHfSAacBQVVfeXFMUGNGZzRvRHlaakRLVm5JbGlDRGFGM0xGUy1UY1ExM1VZTnZhdUVUSTR5WWJZUXY3RU5tcDN0ZXFCVVZneWtNVGRfX0hEZklFSzlZV3RUY25neXA4TGRLR014eVdhVERINUMwcGcwalY0c1JabTVzd3dabzBHM2lFRWVOQTdkR2MxbEdVSC04dWdtb1c4MUxHOGpLeklYQ09QeEdQVnpkUnc?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 3,
+      "categoria": "Bioética y opinión pública",
+      "resumen_previo": "Artículo de un medio especializado que aborda el estado actual de los xenotrasplantes en un momento de cambios. Proporciona contexto sobre la situación del campo sin detalles técnicos específicos.",
+      "extracto": "Los xenotrasplantes, en la encrucijada Redacción Médica"
+    },
+    {
+      "titulo": "A gene-edited pig lung avoided hyperacute rejection in a human recipient; a review charts the barriers that remain",
+      "fuente": "EurekAlert!",
+      "fecha": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9scHVoeWtlZFZIb21sV2xYOExVY1dGS1h4X1phSmpGVXJlTFNseG1LYXRDMjFfalJyMFNTRzlOaVhGamVnNUVCYzBnUkdDMndrenVKcXNETUx1OFY3?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 3,
+      "categoria": "Ciencia y preprints",
+      "resumen_previo": "Se revisa el caso de un pulmón de cerdo modificado genéticamente que logró evitar rechazo hiperagudo en un receptor humano. El artículo examina los obstáculos científicos pendientes en este tipo de procedimientos.",
+      "extracto": "A gene-edited pig lung avoided hyperacute rejection in a human recipient; a review charts the barriers that remain EurekAlert!"
+    },
+    {
+      "titulo": "Keeping Living Medicines Alive｜The Bio Report",
+      "fuente": "finance.biggo.com",
+      "fecha": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhVC1KSVhud3IwNWI2VHFPT283djhzdzdjaGpLYkd1bFIyY2Q3YWlBbnc2SFFseWNuaU9BRzVPUENPbnBmYlN0VUxTQmwzVFJsVndxTk0tNUtnMVVBMk9v?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 2,
+      "categoria": "Industria y financiamiento",
+      "resumen_previo": "Contenido sobre empresas de tecnología biológica desde una perspectiva financiera. Sin detalles sobre avances científicos o clínicos específicos del xenotrasplante.",
+      "extracto": "Keeping Living Medicines Alive｜The Bio Report finance.biggo.com"
+    }
+  ],
+  "menciones": [],
+  "descartados": [
+    {
+      "titulo": "Bosutinib suppressed papillary thyroid cancer models through SIK2-linked signaling",
+      "fuente": "Bioengineer",
+      "fecha": "2026-12-15",
+      "url": "https://bioengineer.org/bosutinib-suppressed-papillary-thyroid-cancer-models-through-sik2-linked-signaling/",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "A study combining patient tissue analyses, cell experiments and mouse xenografts linked bosutinib’s effects in papillary thyroid cancer models to SIK2-associated signaling."
+    },
+    {
+      "titulo": "Gift of Live Michigan breaks record: 1,400 lifesaving organs transplanted in 2026",
+      "fuente": "WPBN",
+      "fecha": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVDZUbDQ0d1JDWkhtOWhJV3ltVmtLV09adlppa05DR2NMcTVRRGQ3VE1lZDV1X2IzanFQY0FXYzhPVUp5N1BlSGxpRFUyYlFTeWl0R09CcDF1Q2t1RFBUMC0tM2dhX3NfaUYxVXdMcnQ2UGdtOGExQXpaUEQyN09haXk5cGE3S3JKNThSQnkzNkRaVVRsN0xTbTZhREdhdHZFalh0eHozMkQzcUFmcHFMU25zM0dFN2tTdGNHdE1zTFdRWDIxZEdxaVFIN2hPUm9uRFE?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "Gift of Live Michigan breaks record: 1,400 lifesaving organs transplanted in 2026 WPBN"
+    },
+    {
+      "titulo": "The Antifreeze Chemist Who Wants to Turn Kidney Transplants Into a Scheduled Procedure",
+      "fuente": "The Clinical Trial Vanguard",
+      "fecha": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYW0zV1RoeEJoV2tuOWFNSGQzVzJhRlNTTzBIcWpfOHFiUWF0YTBnYjY1LWh2U2VTREdhcFkwTEw0Z2Y4TV9CYkRYaU5aVGRaSDNMUEZONzJidnpDcV9Ed3dlNHlmekZVbnFJUDMzUHpFbHlQeWJ6UHhJUHc1WlFXemhidGtwZTB5ZFM0M00zVWdhbjZ0TnZmYU92ZDk1SDZmMDVRMUF1cVRMVDNYeTlxak1INEc3d0dITEwtVU10d2sxUmhLQ3oteVl6NmwzT1d3YTIzOVRXeUx2YVBVWUE?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "The Antifreeze Chemist Who Wants to Turn Kidney Transplants Into a Scheduled Procedure The Clinical Trial Vanguard"
+    },
+    {
+      "titulo": "Rooms for $400-$900 at Trump’s luxury resort? That’s what some world leaders are getting at the G20",
+      "fuente": "KDRV",
+      "fecha": "2026-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM29fN2NPa0pPTE1zQ1ZQdklzSXNZZjJDZU9uUUJHc0tYRUl0UFhSN1lNVjBQcm53TUVwbWwxTWZZeldSaWR1VDBwN210c2lEVnltQXgwNXZzTUxXRjJWdWlpaTNvZWh5X1JhMFFaNXRYc0NOZ0xNTnJHNUZlZV9Mbm0xTFFnbXRGVWl5WndlTlF5TkpxUzZyeEpuaVgxWU9FbDlhQUpGd041V0U2Z0s4SVZsbW5HSkx0NTBCV3k4ZHFDSWNjZjkxbGZ5YjdueUVCajZCTWZrRFNUU0ptOS16QnZNWQ?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "Rooms for $400-$900 at Trump’s luxury resort? That’s what some world leaders are getting at the G20 KDRV"
+    },
+    {
+      "titulo": "Absorption coefficient and reduced scattering coefficient spectra for assessing light distributions in human and porcine posterior ocular tissues",
+      "fuente": "Europe PMC",
+      "fecha": "2026-12-13",
+      "url": "https://doi.org/10.1117/1.jbo.31.12.125002",
+      "tipo": "paper",
+      "nivel": 1,
+      "etiqueta_nivel": "fuente primaria",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "Significance Although porcine eyes are widely used in preclinical studies, their ability to reproduce light distributions in human eyes during laser treatment has not been sufficiently validated. Aim We aim to measure the absorption coefficient and reduced scattering coefficient spectra of human and porcine posterior ocular tissues and to assess the suitability of porcine eyes as a model for human ocular light distributions. Approach Optical properties were measured in the retina, retinal pigment epithelium-choroid complex (RCC), and sclera using a double-integrating-sphere system and inverse "
+    },
+    {
+      "titulo": "Milagro médico: bebé logra respirar tras recibir los pulmones más pequeños del mundo",
+      "fuente": "Primera Hora",
+      "fecha": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG42NFp6STl2RlpHd1VqQXdKVlRXMmpRbERQZGlCbFpFdkw0clJzWlRBTEpIUklFVVB3ejh4WU95UXN0Tks0Q2hRRE5xd0NXd0RDU3Q4bjF3NGxqRjJLOV9lTGJHYnNTaGxXOG15R29meVh5dktWRzJ1OGJfTTNwN1I4YWVLckJGZHhoTV9zYlNfTW1XNWRWOVc2YTA3Znc4M041N3FwV1hHOWh3bjJod1dGYkdhRjhzNDhMdmp2eVJESW5sZWI1cnVxWTBxRWo2dldVVzItdjZZN1k4OVIzak9RbFVLZw?oc=5",
+      "tipo": "prensa",
+      "nivel": 3,
+      "etiqueta_nivel": "reescritura / sin verificar",
+      "relevancia": 1,
+      "categoria": "Otros",
+      "resumen_previo": "",
+      "extracto": "Milagro médico: bebé logra respirar tras recibir los pulmones más pequeños del mundo Primera Hora"
+    }
+  ]
+}
